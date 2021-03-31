@@ -17,11 +17,11 @@ basic usage
 
 use AT\Simple\Json\Json;
 
-$json = Json::default();
-
+// example data
 $a = ["foo" => "one", "bar" => "two"];
 
 // basic encoding and decoding (note $assoc = true is the default mode)
+$json = Json::default();
 $j = $json->encode($a);  // {"foo":"one","bar":"two"}
 $a === $json->decode($j);  // bool (true)
 
