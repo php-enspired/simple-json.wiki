@@ -25,7 +25,7 @@ $a = ["foo" => "one", "bar" => "two"];
 $j = $json->encode($a);  // {"foo":"one","bar":"two"}
 $a === $json->decode($j);  // bool (true)
 
-// special options
+// special options - e.g., "pretty" formatting
 Json::pretty()->encode($a);
 /*
 {
