@@ -1,6 +1,9 @@
 # It's Simple: Json
 
 - **[Getting Started (It's Simple)](/php-enspired/simple-json/wiki/It's-Simple:-Json)**
+  - [dependencies](https://github.com/php-enspired/simple-json/wiki/It's-Simple:-Json#dependencies)
+  - [installation](https://github.com/php-enspired/simple-json/wiki/It's-Simple:-Json#installation)
+  - [basic usage](https://github.com/php-enspired/simple-json/wiki/It's-Simple:-Json#basic-usage)
 - **[Constructor and Factory Methods](/php-enspired/simple-json/wiki/Constructor-and-Factory-Methods)**
   - [`__construct()`](/php-enspired/simple-json/wiki/Constructor-and-Factory-Methods#__construct-array-options---)
   - [`::default()`](/php-enspired/simple-json/wiki/Constructor-and-Factory-Methods#static-default-void---json)
@@ -8,6 +11,11 @@
   - [`::hex()`](/php-enspired/simple-json/wiki/Constructor-and-Factory-Methods#static-hex-void---json)
   - [`::html()`](/php-enspired/simple-json/wiki/Constructor-and-Factory-Methods#static-html-void---json)
   - [`::pretty()`](/php-enspired/simple-json/wiki/Constructor-and-Factory-Methods#static-pretty-void---json)
-- **[Encoding and Decoding]()**
-- **[Managing Options]()**
-- **[Handling Errors]()**
+- **[Encoding and Decoding](/php-enspired/simple-json/wiki/Encoding-and-Decoding)**
+  - [`encode()`](/php-enspired/simple-json/wiki/Encoding-and-Decoding#encode-mixed-data--bool-strict--true---string)
+  - [`decode()`](/php-enspired/simple-json/wiki/Encoding-and-Decoding#decode-string-json---mixed)
+- **[Managing Options](/php-enspired/simple-json/wiki/Managing-Options)**
+  - [`setOptions()`](/php-enspired/simple-json/wiki/Managing-Options#setoptions-array-options---json)
+- **[Handling Errors](/php-enspired/simple-json/wiki/Handling-Errors)**
+  - [`JsonException`](/php-enspired/simple-json/wiki/Handling-Errors#jsonexception)
+  - [`InvalidArgumentException`](/php-enspired/simple-json/wiki/Handling-Errors#invalidargumentexception)

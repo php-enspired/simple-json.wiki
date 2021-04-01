@@ -12,13 +12,10 @@
   - [`::html()`](/php-enspired/simple-json/wiki/Constructor-and-Factory-Methods#static-html-void---json)
   - [`::pretty()`](/php-enspired/simple-json/wiki/Constructor-and-Factory-Methods#static-pretty-void---json)
 - **[Encoding and Decoding](/php-enspired/simple-json/wiki/Encoding-and-Decoding)**
-  - [`encode()`]()
-  - [`decode()`]()
+  - [`encode()`](/php-enspired/simple-json/wiki/Encoding-and-Decoding#encode-mixed-data--bool-strict--true---string)
+  - [`decode()`](/php-enspired/simple-json/wiki/Encoding-and-Decoding#decode-string-json---mixed)
 - **[Managing Options](/php-enspired/simple-json/wiki/Managing-Options)**
-  - [`setOptions()`]()
+  - [`setOptions()`](/php-enspired/simple-json/wiki/Managing-Options#setoptions-array-options---json)
 - **[Handling Errors](/php-enspired/simple-json/wiki/Handling-Errors)**
-  - [`INVALID_ASSOC`]()
-  - [`INVALID_DEPTH`]()
-  - [`INVALID_DECODE_FLAGS`]()
-  - [`INVALID_ENCODE_FLAGS`]()
-  - [`UNSUPPORTED_TYPE`]()
+  - [`JsonException`](/php-enspired/simple-json/wiki/Handling-Errors#jsonexception)
+  - [`InvalidArgumentException`](/php-enspired/simple-json/wiki/Handling-Errors#invalidargumentexception)
